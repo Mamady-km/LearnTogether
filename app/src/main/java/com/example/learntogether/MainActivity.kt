@@ -46,7 +46,7 @@ fun ComposeArticleScreen(modifier: Modifier = Modifier) {
     Column(
         modifier = modifier.verticalScroll(rememberScrollState())
     ) {
-        // 1- Image occupant toute la largeur de l'écran
+        // - Image
         Image(
             painter = painterResource(id = R.drawable.bg_compose_background),
             contentDescription = null,
@@ -54,7 +54,7 @@ fun ComposeArticleScreen(modifier: Modifier = Modifier) {
             modifier = Modifier.fillMaxWidth()
         )
 
-        // 2- Premier Text : titre, 24sp, padding 16dp sur les 4 côtés
+        //  Titre, 24sp, padding 16dp sur les 4 côtés
         Text(
             text = "Jetpack Compose tutorial",
             fontSize = 24.sp,
@@ -66,7 +66,7 @@ fun ComposeArticleScreen(modifier: Modifier = Modifier) {
             )
         )
 
-        // 3- Deuxième Text : taille par défaut, padding 16dp start/end, Justify
+        // Taille par défaut, padding 16dp start/end, Justify
         Text(
             text = "Jetpack Compose is a modern toolkit for building native Android UI. " +
                     "Compose simplifies and accelerates UI development on Android with less code, " +
@@ -75,7 +75,7 @@ fun ComposeArticleScreen(modifier: Modifier = Modifier) {
             modifier = Modifier.padding(start = 16.dp, end = 16.dp)
         )
 
-        // 4- Troisième Text : taille par défaut, padding 16dp sur les 4 côtés, Justify
+        // Taille par défaut, padding 16dp sur les 4 côtés, Justify
         Text(
             text = "In this tutorial, you build a simple UI component with declarative " +
                     "functions. You call Compose functions to say what elements you want and the " +
